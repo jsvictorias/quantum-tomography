@@ -4,4 +4,6 @@ version = "0.1.0"
 description = "A project based on quantum tomography"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "qiskit>=2.6.2",
+]
